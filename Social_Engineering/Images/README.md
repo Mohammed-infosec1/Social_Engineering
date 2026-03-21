@@ -16,7 +16,7 @@ This example demonstrates a phishing email and highlights key indicators of a so
 
 
 
-![Phishing Example](Images/phishing_example.png)
+![Phishing Example](./phishing_example.png)
 
 
 
