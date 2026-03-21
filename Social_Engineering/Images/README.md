@@ -32,7 +32,7 @@ This scenario presents a more realistic phishing attack with deeper threat analy
 
 
 
-![Phishing Analysis](Images/phishing_analysis_v2.png)
+![Phishing Analysis](./phishing_analysis_v2.png)
 
 
 
@@ -48,7 +48,7 @@ This diagram shows the step-by-step process of a social engineering attack from 
 
 
 
-![Attack Flow](Images/attack_flow.png)
+![Attack Flow](./attack_flow.png)
 
 
 
