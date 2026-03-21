@@ -16,7 +16,7 @@ This example demonstrates a phishing email and highlights key indicators of a so
 
 
 
-!\[Phishing Example](images/phishing\_example.png)
+![Phishing Example](Images/phishing_example.png)
 
 
 
@@ -32,7 +32,7 @@ This scenario presents a more realistic phishing attack with deeper threat analy
 
 
 
-!\[Phishing Analysis](images/phishing\_analysis\_v2.png)
+![Phishing Analysis](Images/phishing_analysis_v2.png)
 
 
 
@@ -48,7 +48,7 @@ This diagram shows the step-by-step process of a social engineering attack from 
 
 
 
-!\[Attack Flow](images/attack\_flow.png)
+![Attack Flow](Images/attack_flow.png)
 
 
 
